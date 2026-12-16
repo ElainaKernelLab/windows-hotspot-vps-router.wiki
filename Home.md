@@ -1,4 +1,4 @@
-# VPS 热点开关 V2 · Wiki
+# VPS 热点开关 V3 · Wiki
 
 把一台 Windows 电脑变成「随身 VPS 路由器」：手机连上电脑的 Wi-Fi 热点，出口 IP 就是你 VPS 的公网 IP，**手机上不需要装任何 VPN 软件**。
 
@@ -9,22 +9,26 @@
 - **一键部署**：自动下载 mihomo 核心，支持断点续传与镜像列表
 - **fail-close**：隧道断开 = 手机断网，绝不回退本地宽带
 - **绿色软件**：解压即用，卸载按钮完整清理系统改动
+- **现代 UI（V3）**：白色 + 初音色 `#39C5BB` 卡片式界面，功能与 V2 完全一致
 
 > **会话模式**：开启期间，电脑本机的全部流量也走 VPS 出口。
+>
+> **V3 是 V2 的纯界面迭代**：引擎、配置格式与会话标识（TUN 网卡名、防火墙组、端口）都与 V2 相同，
+> 可直接接管/清理 V2 残留。**请勿同时运行 V2 与 V3。**
 
 ## 下载
 
-发行包在仓库的 [`release/VPS-Hotspot-V2-v1.0.0.zip`](https://github.com/ElainaKernelLab/windows-hotspot-vps-router/blob/main/release/VPS-Hotspot-V2-v1.0.0.zip)（约 200 KB，解压即用）。
-包内不含 mihomo 核心，首次「一键部署」时自动下载（约 61 MB）。
+发行包在仓库的 [`release/VPS-Hotspot-V3-v3.0.0.zip`](https://github.com/ElainaKernelLab/windows-hotspot-vps-router/blob/main/release/VPS-Hotspot-V3-v3.0.0.zip)（约 206 KB，解压即用），也可从 [Releases](https://github.com/ElainaKernelLab/windows-hotspot-vps-router/releases/latest) 下载。
+包内不含 mihomo 核心，首次「部署」时自动下载（约 61 MB）。
 
 > 若点开下载无反应：部分网络环境无法访问 `raw.githubusercontent.com`。
 > 改用仓库首页 **Code → Download ZIP**（走 `codeload.github.com`，通常可用），解压后在 `release\` 目录里取发行包。
 
 ## 三步上手
 
-1. 解压发行包，双击 `VPS-Hotspot-V2.exe`（需管理员权限，首次会弹 UAC）；
-2. 「设置」填写 VPS 服务器、WireGuard 密钥等参数（密钥可在「密钥工具」页一键生成），然后点「一键部署」；
-3. 点「开启热点」，手机连上 Wi-Fi 后访问 https://api.ipify.org 验证出口 IP。
+1. 解压发行包，双击 `VPS-Hotspot-V3.exe`（需管理员权限，首次会弹 UAC）；
+2. 「设置」填写 VPS 服务器、WireGuard 密钥等参数（密钥可在「密钥工具」页一键生成），然后点「部署」；
+3. 点「热点会话」卡的「开启」，手机连上 Wi-Fi 后访问 https://api.ipify.org 验证出口 IP。
 
 ## 文档目录
 
